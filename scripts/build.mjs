@@ -38,11 +38,10 @@ for (const [name, svg] of Object.entries(files)) {
 
 const v = (name) => createHash("sha1").update(files[name] ?? "").digest("hex").slice(0, 8);
 const img = (name, alt, width = "100%") => `<img src="assets/${name}.svg?v=${v(name)}" width="${width}" alt="${alt}">`;
-const link = (href, inner) => `<a href="${href}">${inner}</a>`;
 
 const projectTiles = [
-  ...repos.map((r) => link(r.url, img(`project-${r.name.toLowerCase()}`, r.name.toLowerCase(), "49%"))),
-  link(`https://github.com/${login}?tab=repositories`, img("project-all", "all repositories", "49%")),
+  ...repos.map((r) => img(`project-${r.name.toLowerCase()}`, r.name.toLowerCase(), "49%")),
+  img("project-all", "all repositories", "49%"),
 ];
 
 const projectRows = [];
