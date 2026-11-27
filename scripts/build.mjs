@@ -42,9 +42,11 @@ const img = (name, alt, width = "100%") => {
   return `<picture><source media="(prefers-color-scheme: dark)" srcset="${src}"><img src="${src}" width="${width}" alt="${alt}"></picture>`;
 };
 
+const link = (href, inner) => `<a href="${href}">${inner}</a>`;
+
 const projectTiles = [
-  ...repos.map((r) => img(`project-${r.name.toLowerCase()}`, r.name.toLowerCase(), "49%")),
-  img("project-all", "all repositories", "49%"),
+  ...repos.map((r) => link(r.url, img(`project-${r.name.toLowerCase()}`, r.name.toLowerCase(), "49%"))),
+  link(`https://github.com/${login}?tab=repositories`, img("project-all", "all repositories", "49%")),
 ];
 
 const projectRows = [];
