@@ -8,9 +8,9 @@
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack.svg?v=1a72b2e9"><img src="assets/stack.svg?v=1a72b2e9" width="100%" alt="tech stack"></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pronibgr.svg?v=e9003630"><img src="assets/project-pronibgr.svg?v=e9003630" width="49%" alt="pronibgr"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-vozdukhano.svg?v=cdbb550b"><img src="assets/project-vozdukhano.svg?v=cdbb550b" width="49%" alt="vozdukhano"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-vozdukhano.svg?v=04967c8d"><img src="assets/project-vozdukhano.svg?v=04967c8d" width="49%" alt="vozdukhano"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-term-portfolio.svg?v=666b4ee7"><img src="assets/project-term-portfolio.svg?v=666b4ee7" width="49%" alt="term-portfolio"></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-term-portfolio.svg?v=27f2a155"><img src="assets/project-term-portfolio.svg?v=27f2a155" width="49%" alt="term-portfolio"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-all.svg?v=46153d73"><img src="assets/project-all.svg?v=46153d73" width="49%" alt="all repositories"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-lumen.browser-linux.svg?v=cc3efb83"><img src="assets/project-lumen.browser-linux.svg?v=cc3efb83" width="49%" alt="lumen.browser-linux"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-all.svg?v=46153d73"><img src="assets/project-all.svg?v=46153d73" width="49%" alt="all repositories"></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats.svg?v=3d23801d"><img src="assets/stats.svg?v=3d23801d" width="100%" alt="github activity"></picture></p>
 

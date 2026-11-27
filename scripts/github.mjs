@@ -124,7 +124,10 @@ const fetchRestFallback = async (login) => {
     activeDays: 0,
     days21: buildCalendar21([]),
     languages,
-    projects: repos.slice(0, 6).map((r) => ({
+    projects: repos
+      .filter((r) => r.name.toLowerCase() !== login.toLowerCase())
+      .slice(0, 6)
+      .map((r) => ({
       name: r.name,
       description: r.description,
       stargazerCount: r.stargazers_count ?? 0,
@@ -161,6 +164,7 @@ export const fetchProfile = async (login) => {
     .map((d) => ({ date: d.date, count: d.contributionCount }));
 
   const projects = [...u.pinnedItems.nodes, ...u.recent.nodes]
+    .filter((repo) => repo.name.toLowerCase() !== login.toLowerCase())
     .filter((repo, index, all) => all.findIndex((other) => other.name === repo.name) === index)
     .slice(0, 6);
 
