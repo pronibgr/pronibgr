@@ -37,7 +37,10 @@ for (const [name, svg] of Object.entries(files)) {
 }
 
 const v = (name) => createHash("sha1").update(files[name] ?? "").digest("hex").slice(0, 8);
-const img = (name, alt, width = "100%") => `<img src="assets/${name}.svg?v=${v(name)}" width="${width}" alt="${alt}">`;
+const img = (name, alt, width = "100%") => {
+  const src = `assets/${name}.svg?v=${v(name)}`;
+  return `<picture><source media="(prefers-color-scheme: dark)" srcset="${src}"><img src="${src}" width="${width}" alt="${alt}"></picture>`;
+};
 
 const projectTiles = [
   ...repos.map((r) => img(`project-${r.name.toLowerCase()}`, r.name.toLowerCase(), "49%")),
