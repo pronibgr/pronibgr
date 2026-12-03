@@ -1,6 +1,7 @@
 import { W, chip, icon, p, sectionTitle, svg, txt } from "../theme.mjs";
 
 const JOBS = [
+  { period: "dec 2026 — ??", company: "news-ai", role: "creator & developer", active: true },
   { period: "sep 2026 — ??", company: "lumen browser", role: "creator & developer · lightweight linux browser", active: true },
   { period: "nov 2026 — nov 2026", company: "project vix (failed)", role: "experimental project · archived", active: false },
 ];

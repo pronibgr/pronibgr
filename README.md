@@ -4,7 +4,7 @@
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about.svg?v=7d42ee4e"><img src="assets/about.svg?v=7d42ee4e" width="100%" alt="about me"></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience.svg?v=71a6085b"><img src="assets/experience.svg?v=71a6085b" width="100%" alt="experience"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience.svg?v=847646b6"><img src="assets/experience.svg?v=847646b6" width="100%" alt="experience"></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack.svg?v=a9ed4897"><img src="assets/stack.svg?v=a9ed4897" width="100%" alt="tech stack"></picture></p>
 
@@ -18,6 +18,6 @@
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave.svg?v=302e9d82"><img src="assets/wave.svg?v=302e9d82" width="100%" alt=""></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg?v=0742d4cd"><img src="assets/footer.svg?v=0742d4cd" width="100%" alt="updated"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg?v=a1542dcc"><img src="assets/footer.svg?v=a1542dcc" width="100%" alt="updated"></picture></p>
 
 </div>
