@@ -4,7 +4,7 @@ const ABOUT = [
   ["person", "beginner developer, pentester & electronics enthusiast"],
   ["bolt", "love building microcontroller-based electronic devices"],
   ["terminal", "experimenting with os builds, linux & docker"],
-  ["code", "coding in python, c++, c#, and rust · whoami"],
+  ["code", "coding in python, c++, c#, rust, and lua · whoami"],
 ];
 
 export const about = () => {

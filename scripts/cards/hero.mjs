@@ -33,7 +33,7 @@ export const hero = () => {
   const chips = [
     ["terminal", "fsociety"],
     ["bolt", "electronics & mcu"],
-    ["code", "py · c++ · c# · rust"],
+    ["code", "py · c++ · c# · rust · lua"],
   ];
   chips.forEach(([ic, label], i) => {
     const c = chip(cx2, 236, label, ic, 0.6 + i * 0.1, 36, 15, "tonal");

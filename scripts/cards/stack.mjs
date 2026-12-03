@@ -8,6 +8,7 @@ const STACK = [
       ["code", "c++"],
       ["brand:dotnet", "c#"],
       ["brand:rust", "rust"],
+      ["code", "lua"],
     ],
   ],
   [
