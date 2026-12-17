@@ -18,6 +18,6 @@
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave.svg?v=302e9d82"><img src="assets/wave.svg?v=302e9d82" width="100%" alt=""></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg?v=ea6483fd"><img src="assets/footer.svg?v=ea6483fd" width="100%" alt="updated"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg?v=bc5ca272"><img src="assets/footer.svg?v=bc5ca272" width="100%" alt="updated"></picture></p>
 
 </div>
