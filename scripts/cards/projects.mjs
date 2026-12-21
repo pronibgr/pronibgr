@@ -1,21 +1,7 @@
 import { chip, icon, p, shape, svg, textWidth, txt, wrap } from "../theme.mjs";
+import { pickRepoIcon } from "../icon-picker.mjs";
 
 const SHAPES = ["cookie", "clover", "sunny", "flower"];
-const LANG_ICONS = {
-  rust: "brand:rust",
-  python: "brand:python",
-  typescript: "brand:typescript",
-  "c#": "brand:dotnet",
-  "c++": "code",
-  html: "language",
-};
-
-const pickIcon = (name, desc, lang) => {
-  const hay = `${name} ${desc}`.toLowerCase();
-  if (hay.includes("browser") || hay.includes("web")) return "language";
-  if (hay.includes("term") || hay.includes("portfolio")) return "terminal";
-  return LANG_ICONS[(lang ?? "").toLowerCase()] ?? "code";
-};
 
 export const projectCard = (repo, index = 0) => {
   const w = 412;
@@ -25,7 +11,7 @@ export const projectCard = (repo, index = 0) => {
   const text = (repo.description || "no description yet.").toLowerCase();
   const lang = repo.primaryLanguage?.name?.toLowerCase();
   const tags = lang ? [lang] : [];
-  const ic = pickIcon(title, text, lang);
+  const ic = pickRepoIcon(repo);
   const sh = SHAPES[index % SHAPES.length];
   const stars = repo.stargazerCount ?? 0;
 

@@ -4,6 +4,7 @@ import { brand as extraBrand } from "./icons.mjs";
 export const W = 840;
 
 const ICONS = JSON.parse(readFileSync(new URL("../data/icons.json", import.meta.url), "utf8"));
+const REPO_ICONS = JSON.parse(readFileSync(new URL("../data/repo-icons.json", import.meta.url), "utf8"));
 const METRICS = JSON.parse(readFileSync(new URL("../data/metrics.json", import.meta.url), "utf8"));
 const FONT = readFileSync(new URL("../fonts/GoogleSansFlex-subset.woff2", import.meta.url)).toString("base64");
 
@@ -97,7 +98,7 @@ export const icon = (name, x, y, size, fill) => {
     const s = size / 24;
     return `<path d="${d}" fill="${fill}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${s.toFixed(4)})"/>`;
   }
-  const sym = ICONS.symbol[name];
+  const sym = ICONS.symbol[name] ?? REPO_ICONS[name];
   if (!sym) return "";
   const [vx, vy, vw] = sym.vb.split(" ").map(Number);
   const s = size / vw;

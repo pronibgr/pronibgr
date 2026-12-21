@@ -9,7 +9,7 @@ const token = () => {
   }
 };
 
-const repoFields = "name description stargazerCount url isFork primaryLanguage{name}";
+const repoFields = "name description stargazerCount url isFork primaryLanguage{name} repositoryTopics(first:10){nodes{topic{name}}}";
 
 const query = `query($login:String!){user(login:$login){
   followers{totalCount}
@@ -134,6 +134,7 @@ const fetchRestFallback = async (login) => {
       url: r.html_url,
       isFork: Boolean(r.fork),
       primaryLanguage: r.language ? { name: r.language } : null,
+      topics: Array.isArray(r.topics) ? r.topics : [],
     })),
     current: 0,
     longest: 0,
