@@ -12,12 +12,12 @@
 
 <p><a href="https://github.com/pronibgr/news-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-news-ai.svg?v=0aa29cee"><img src="assets/project-news-ai.svg?v=0aa29cee" width="49%" alt="news-ai"></picture></a>&nbsp;<a href="https://github.com/pronibgr?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-all.svg?v=46153d73"><img src="assets/project-all.svg?v=46153d73" width="49%" alt="all repositories"></picture></a></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats.svg?v=b907c74d"><img src="assets/stats.svg?v=b907c74d" width="100%" alt="github activity"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats.svg?v=a1c238d2"><img src="assets/stats.svg?v=a1c238d2" width="100%" alt="github activity"></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak.svg?v=3fe60d17"><img src="assets/streak.svg?v=3fe60d17" width="100%" alt="streak"></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave.svg?v=302e9d82"><img src="assets/wave.svg?v=302e9d82" width="100%" alt=""></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg?v=38e5ffc9"><img src="assets/footer.svg?v=38e5ffc9" width="100%" alt="updated"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg?v=ac32a4dc"><img src="assets/footer.svg?v=ac32a4dc" width="100%" alt="updated"></picture></p>
 
 </div>
